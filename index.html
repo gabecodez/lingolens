@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore everyday scenes in seven languages. Hover or tap words, characters, and phrases to see what they mean.">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>LingoLens · Read the scene</title>
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="./" aria-label="LingoLens home"><span class="brand-icon" aria-hidden="true">文</span>LingoLens</a>
+      <div class="language-picker">
+        <label for="language">Reading in</label>
+        <select id="language"></select>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <div class="intro">
+      <h1>Read the scene.</h1>
+      <p><span class="desktop-hint">Hover or tap</span><span class="touch-hint">Tap</span> a word, character, or phrase to see what it means.</p>
+    </div>
+
+    <section class="reader" aria-label="Scene reader">
+      <div class="scene-photo">
+        <img id="picture" width="1200" height="940" alt="" fetchpriority="high">
+      </div>
+
+      <div class="reading-panel">
+        <div class="reading-heading">
+          <h2 id="scene-name"></h2>
+          <span id="scene-count"></span>
+        </div>
+
+        <div id="sentence" class="sentence"></div>
+        <p class="sentence-reading" id="sentence-reading" hidden></p>
+        <button type="button" class="translation-toggle" id="translation-toggle" aria-expanded="false" aria-controls="translation">Show translation</button>
+        <p class="translation" id="translation" hidden></p>
+
+        <div id="modes" class="modes" role="group" aria-label="Look up by"></div>
+        <div id="options" class="options" role="group" aria-label="Lookup options" hidden></div>
+
+        <div class="definition" id="definition" role="status">
+          <div class="definition-heading">
+            <strong id="entry"></strong>
+            <span id="entry-reading"></span>
+            <span id="entry-kind" class="entry-kind"></span>
+          </div>
+          <p id="meaning"></p>
+          <p id="note" class="note" hidden></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene-library" aria-labelledby="library-title">
+      <div class="library-heading">
+        <h2 id="library-title">Explore scenes</h2>
+        <div class="arrows" role="group" aria-label="Scene navigation">
+          <button type="button" id="previous" aria-label="Previous scene">←</button>
+          <button type="button" id="next" aria-label="Next scene">→</button>
+        </div>
+      </div>
+      <div class="scene-list" id="scene-list" role="group" aria-label="Choose a scene"></div>
+    </section>
+
+    <noscript><p>Turn on JavaScript to browse the scenes and look up definitions.</p></noscript>
+  </main>
+</body>
+</html>
