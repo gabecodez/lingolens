@@ -5,6 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Explore everyday scenes in seven languages. Hover or tap words, characters, and phrases to see what they mean.">
   <meta name="theme-color" content="#f8f7f2">
+  <script>
+    if (location.origin === 'https://gabecodez.github.io' && location.pathname.startsWith('/lingolens/')) {
+      const ads = document.createElement('script')
+      ads.async = true
+      ads.crossOrigin = 'anonymous'
+      ads.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7669980320440394'
+      document.head.append(ads)
+    }
+  </script>
   <title>LingoLens · Read the scene</title>
   <link rel="icon" href="assets/icon.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
@@ -71,6 +80,7 @@
 
     <noscript><p>Turn on JavaScript to browse the scenes and look up definitions.</p></noscript>
   </main>
+  <p style="text-align:center;font:14px/1.6 system-ui"><a style="color:#314459" href="https://gabecodez.github.io/privacy.html">Privacy and ads</a></p>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"36ef973e33aa4863bb3443e5e3e0b329"}'></script>
 </body>
 </html>
